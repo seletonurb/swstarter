@@ -1,0 +1,20 @@
+{
+  "env": {
+    "es6": true,
+    "node": true
+  },
+  "extends": [
+    "airbnb-base"
+  ],
+  "globals": {},
+  "parserOptions": {
+    "ecmaVersion": 2018
+  },
+  "rules": {
+    "no-return-assign": "off",
+    "no-console": "off",
+    "no-restricted-syntax": "off",
+    "no-prototype-builtins": "off",
+    "guard-for-in": "off"
+  }
+}
